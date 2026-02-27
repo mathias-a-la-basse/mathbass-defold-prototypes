@@ -1,0 +1,28 @@
+image: "/assets/images/PlayStation - Castlevania_ Symphony of the Night - Playable Characters - Alucard.png"
+tile_width: 140
+tile_height: 95
+collision_groups: "default"
+animations {
+  id: "double_jump"
+  start_tile: 276
+  end_tile: 280
+}
+animations {
+  id: "idle"
+  start_tile: 1
+  end_tile: 6
+  fps: 15
+}
+animations {
+  id: "walk"
+  start_tile: 39
+  end_tile: 54
+  fps: 15
+}
+animations {
+  id: "walk_start"
+  start_tile: 20
+  end_tile: 35
+}
+extrude_borders: 2
+sprite_trim_mode: SPRITE_TRIM_MODE_4
