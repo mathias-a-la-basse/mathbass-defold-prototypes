@@ -6,23 +6,57 @@ animations {
   id: "double_jump"
   start_tile: 276
   end_tile: 280
+  fps: 20
 }
 animations {
   id: "idle"
   start_tile: 1
   end_tile: 6
-  fps: 15
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 7
+}
+animations {
+  id: "jump_down"
+  start_tile: 236
+  end_tile: 244
+  fps: 20
+}
+animations {
+  id: "jump_forward"
+  start_tile: 258
+  end_tile: 261
+  fps: 20
+}
+animations {
+  id: "jump_landing"
+  start_tile: 267
+  end_tile: 274
+  fps: 20
+}
+animations {
+  id: "jump_up"
+  start_tile: 229
+  end_tile: 234
+  fps: 20
 }
 animations {
   id: "walk"
   start_tile: 39
   end_tile: 54
-  fps: 15
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 20
+}
+animations {
+  id: "walk_end"
+  start_tile: 77
+  end_tile: 94
+  fps: 20
 }
 animations {
   id: "walk_start"
   start_tile: 20
   end_tile: 35
+  fps: 20
 }
 extrude_borders: 2
 sprite_trim_mode: SPRITE_TRIM_MODE_4

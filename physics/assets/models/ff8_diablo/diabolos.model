@@ -1,0 +1,37 @@
+mesh: "/assets/models/ff8_diablo/diabolos.gltf"
+skeleton: "/assets/models/ff8_diablo/diabolos.gltf"
+animations: "/assets/models/ff8_diablo/diabolos.gltf"
+default_animation: "animation"
+name: "diabolos"
+materials {
+  name: "ffdtex0"
+  material: "/builtins/materials/model.material"
+  textures {
+    sampler: "tex0"
+    texture: "/assets/models/ff8_diablo/baseColor_1.png"
+  }
+}
+materials {
+  name: "ffdtex1"
+  material: "/builtins/materials/model.material"
+  textures {
+    sampler: "tex0"
+    texture: "/assets/models/ff8_diablo/baseColor_2.png"
+  }
+}
+materials {
+  name: "ffdtex2"
+  material: "/builtins/materials/model.material"
+  textures {
+    sampler: "tex0"
+    texture: "/assets/models/ff8_diablo/baseColor_3.png"
+  }
+}
+materials {
+  name: "ffdtex3"
+  material: "/builtins/materials/model.material"
+  textures {
+    sampler: "tex0"
+    texture: "/assets/models/ff8_diablo/baseColor_4.png"
+  }
+}
