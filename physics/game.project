@@ -15,6 +15,8 @@ input_method = HiddenInputField
 [physics]
 gravity_y = -1000.0
 scale = 0.01
+use_fixed_timestep = 1
+debug_alpha = 0.4
 
 [html5]
 scale_mode = stretch
@@ -28,4 +30,12 @@ subpixels = 0
 [graphics]
 default_texture_min_filter = nearest
 default_texture_mag_filter = nearest
+
+[input]
+game_binding = /builtins/input/all.input_bindingc
+
+[render]
+clear_color_red = 0.2
+clear_color_green = 0.3
+clear_color_blue = 0.2
 

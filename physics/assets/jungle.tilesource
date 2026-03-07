@@ -1,5 +1,306 @@
 image: "/assets/images/tileset_jungle.png"
 tile_width: 32
 tile_height: 32
+collision: "/assets/images/tileset_jungle.png"
+convex_hulls {
+  index: 0
+  count: 5
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 5
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 9
+  count: 5
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 14
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 18
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 22
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 26
+  count: 8
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 34
+  count: 6
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 40
+  count: 7
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 47
+  count: 4
+  collision_group: ""
+}
+convex_hulls {
+  index: 51
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 55
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 59
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 63
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 67
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 71
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 75
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 79
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 83
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 87
+  count: 4
+  collision_group: ""
+}
+convex_hulls {
+  index: 91
+  count: 5
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 96
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 100
+  count: 5
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 105
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 109
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 113
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 117
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 121
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 125
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 129
+  count: 4
+  collision_group: ""
+}
+convex_hulls {
+  index: 133
+  count: 8
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 141
+  count: 6
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 147
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 151
+  count: 6
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 157
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 161
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 165
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 169
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 173
+  count: 9
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 182
+  count: 4
+  collision_group: ""
+}
+convex_hulls {
+  index: 186
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 190
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 194
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 198
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 202
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 206
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 210
+  count: 3
+  collision_group: ""
+}
+convex_hulls {
+  index: 213
+  count: 3
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 216
+  count: 9
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 225
+  count: 4
+  collision_group: ""
+}
+convex_hulls {
+  index: 229
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 233
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 237
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 241
+  count: 6
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 247
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 251
+  count: 6
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 257
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 261
+  count: 4
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 265
+  count: 8
+  collision_group: "walls"
+}
+convex_hulls {
+  index: 273
+  count: 6
+  collision_group: "walls"
+}
 collision_groups: "walls"
 extrude_borders: 2

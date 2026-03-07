@@ -1,0 +1,99 @@
+
+local MSG = {
+	FOLLOW = hash('follow'),
+	UNFOLLOW = hash('unfollow'),
+	REFOLLOW = hash('refollow')
+}
+
+local URL = {
+	label = '#label'
+}
+
+local function resolveUrl() 
+	for k,v in pairs(URL) do 
+		URL[k] = msg.url(v)
+	end
+end
+
+function init(self)
+	msg.post(".", "acquire_input_focus")
+	self.target = nil
+	self.last_target = nil
+	self.pos = go.get_world_position()
+	self.viewport_w = 400
+	self.viewport_h = 300
+	self.debug = false
+	self.debug_physics = false
+	self.speed = 50
+	resolveUrl() 
+	msg.post( URL.label,'disable')
+end
+
+function on_message(self, message_id, message, sender)
+	if message_id == hash("follow") then -- <1>
+		self.target = sender
+		self.last_target = self.target
+	elseif message_id == hash("unfollow") then -- <3>
+		self.target = nil
+	elseif message_id == hash('refollow') then 
+		if self.target then 
+			msg.post('.',MSG.UNFOLLOW)
+		else
+			self.target = self.last_target
+		end
+	elseif message_id == hash("toggle_debug") then 
+		if not self.debug then 
+			-- activate cam debug 
+			self.debug = not self.debug
+			msg.post('#label','enable')
+		elseif not self.debug_physics then 
+			-- activate physics debug
+			self.debug_physics = not self.debug_physics
+			msg.post("@system:", "toggle_physics_debug")
+		else
+			-- deactivate everyone
+			self.debug = not self.debug
+			self.debug_physics = not self.debug_physics
+			msg.post("@system:", "toggle_physics_debug")
+			msg.post('#label','disable')
+		end
+	end
+end
+
+local function vfloor(v)
+	return vmath.vector3(math.floor(v.x), math.floor(v.y), math.floor(v.z))
+end
+
+local function str_vector(v)
+	return '(' .. v.x .. ', ' .. v.y .. ', ' .. v.z ..')'
+end
+
+function late_update(self,dt)
+	if self.target then 
+		local target_pos = go.get_world_position(self.target) + vmath.vector3(self.viewport_w/2, self.viewport_h/2, 0)
+		local new_pos = vmath.lerp(0.3, self.pos, target_pos)
+		self.pos = new_pos
+		go.set_position(self.pos)
+	end
+	if self.debug then 
+		label.set_text('#label', str_vector(vfloor(self.pos)) )
+	end
+end
+
+function on_input(self, action_id, action)
+	if action_id == hash('key_f12') and action.released then 
+		msg.post('.', 'toggle_debug')
+	elseif self.debug then 
+		if action_id== hash('key_numpad_4') then 
+			self.pos.x = self.pos.x - self.speed
+		elseif action_id== hash('key_numpad_6')  then 
+			self.pos.x = self.pos.x + self.speed
+		elseif action_id== hash('key_numpad_2')  then 
+			self.pos.y = self.pos.y - self.speed
+		elseif action_id== hash('key_numpad_8')  then 
+			self.pos.y = self.pos.y + self.speed
+		elseif action_id== hash('key_numpad_5') and action.released then 
+			msg.post('.', MSG.REFOLLOW)
+		end
+	end
+end

@@ -1,0 +1,91 @@
+tile_set: "/assets/rpg_makervx_ts2.tilesource"
+layers {
+  id: "layer1"
+  z: 0.0
+  cell {
+    x: 6
+    y: 1
+    tile: 738
+  }
+  cell {
+    x: 23
+    y: 1
+    tile: 738
+  }
+  cell {
+    x: 28
+    y: 1
+    tile: 738
+  }
+  cell {
+    x: 31
+    y: 1
+    tile: 738
+  }
+  cell {
+    x: 32
+    y: 1
+    tile: 738
+  }
+  cell {
+    x: 33
+    y: 1
+    tile: 738
+  }
+  cell {
+    x: 6
+    y: 2
+    tile: 706
+  }
+  cell {
+    x: 23
+    y: 2
+    tile: 706
+  }
+  cell {
+    x: 28
+    y: 2
+    tile: 706
+  }
+  cell {
+    x: 31
+    y: 2
+    tile: 738
+  }
+  cell {
+    x: 32
+    y: 2
+    tile: 738
+  }
+  cell {
+    x: 33
+    y: 2
+    tile: 738
+  }
+  cell {
+    x: 31
+    y: 3
+    tile: 706
+  }
+  cell {
+    x: 32
+    y: 3
+    tile: 706
+  }
+  cell {
+    x: 33
+    y: 3
+    tile: 738
+  }
+  cell {
+    x: 33
+    y: 4
+    tile: 706
+  }
+  cell {
+    x: 29
+    y: 8
+    tile: 738
+  }
+}
+material: "/builtins/materials/tile_map.material"
